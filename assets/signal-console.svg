@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Amir Hossein Kazemkhani AI systems signal console</title>
+  <desc id="desc">A dark technical console introducing Amir as an AI systems engineer. A three-row matrix maps voice agents, evaluation infrastructure, and developer tools across ingest, reason, verify, and act.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071018"/>
+      <stop offset="0.54" stop-color="#0a1118"/>
+      <stop offset="1" stop-color="#06090d"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#56d8ff"/>
+      <stop offset="1" stop-color="#b7f36b"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#263645" stroke-width="1" opacity=".22"/>
+    </pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="420" rx="24" fill="url(#panel)"/>
+  <rect x="1" y="1" width="1198" height="418" rx="23" fill="none" stroke="#283847" stroke-width="2"/>
+  <path d="M1 58H1199" stroke="#263745"/>
+  <rect x="1" y="59" width="1198" height="314" fill="url(#grid)"/>
+
+  <circle cx="29" cy="29" r="5" fill="#ff6b6b"/>
+  <circle cx="47" cy="29" r="5" fill="#f2c94c"/>
+  <circle cx="65" cy="29" r="5" fill="#7ee787"/>
+  <text x="91" y="34" fill="#9cb0bf" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13" letter-spacing="2">AK / SIGNAL CONSOLE</text>
+  <text x="972" y="34" fill="#647886" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" letter-spacing="2">SYSTEMS ONLINE / 03</text>
+
+  <text x="48" y="104" fill="#68daf7" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13" letter-spacing="3">AMIR HOSSEIN KAZEMKHANI</text>
+  <text x="48" y="159" fill="#f5f7f9" font-family="Inter, Arial, sans-serif" font-size="45" font-weight="700" letter-spacing="-1">Production AI.</text>
+  <text x="48" y="208" fill="#f5f7f9" font-family="Inter, Arial, sans-serif" font-size="45" font-weight="700" letter-spacing="-1">Proven in the loop.</text>
+  <rect x="48" y="235" width="480" height="1" fill="url(#signal)" opacity=".7"/>
+  <text x="48" y="272" fill="#b7c5ce" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="15" letter-spacing="1.2">VOICE AGENTS</text>
+  <text x="48" y="302" fill="#b7c5ce" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="15" letter-spacing="1.2">EVALUATION INFRASTRUCTURE</text>
+  <text x="48" y="332" fill="#b7c5ce" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="15" letter-spacing="1.2">OPEN DEVELOPER TOOLS</text>
+
+  <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">
+    <text x="702" y="104" fill="#68daf7" font-size="12" letter-spacing="2.4">OPERATIONAL MATRIX</text>
+    <text x="729" y="147" fill="#718492" font-size="11" text-anchor="middle">INGEST</text>
+    <text x="843" y="147" fill="#718492" font-size="11" text-anchor="middle">REASON</text>
+    <text x="957" y="147" fill="#718492" font-size="11" text-anchor="middle">VERIFY</text>
+    <text x="1071" y="147" fill="#718492" font-size="11" text-anchor="middle">ACT</text>
+    <text x="628" y="194" fill="#9eb0bc" font-size="12">VOICE</text>
+    <text x="628" y="254" fill="#9eb0bc" font-size="12">EVAL</text>
+    <text x="628" y="314" fill="#9eb0bc" font-size="12">TOOLS</text>
+  </g>
+
+  <g fill="none" stroke="#345062" stroke-width="2">
+    <path d="M729 190H1071"/><path d="M729 250H1071"/><path d="M729 310H1071"/>
+    <path d="M729 190V310"/><path d="M843 190V310"/><path d="M957 190V310"/><path d="M1071 190V310"/>
+  </g>
+  <g fill="#0a1118" stroke="#4f7183" stroke-width="2">
+    <circle cx="729" cy="190" r="8"/><circle cx="843" cy="190" r="8"/><circle cx="957" cy="190" r="8"/><circle cx="1071" cy="190" r="8"/>
+    <circle cx="729" cy="250" r="8"/><circle cx="843" cy="250" r="8"/><circle cx="957" cy="250" r="8"/><circle cx="1071" cy="250" r="8"/>
+    <circle cx="729" cy="310" r="8"/><circle cx="843" cy="310" r="8"/><circle cx="957" cy="310" r="8"/><circle cx="1071" cy="310" r="8"/>
+  </g>
+  <g filter="url(#glow)">
+    <circle cx="1071" cy="190" r="6" fill="#b7f36b"/>
+    <circle cx="957" cy="250" r="6" fill="#68daf7"/>
+    <circle cx="843" cy="310" r="6" fill="#68daf7"/>
+  </g>
+  <path d="M981 163V336" stroke="#76e5ff" stroke-width="2" opacity=".18"/>
+
+  <path d="M1 373H1199" stroke="#263745"/>
+  <text x="48" y="397" fill="#718492" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" letter-spacing="1.7">DUBAI, UAE  //  NOVA LABS</text>
+  <text x="1152" y="397" fill="#9cb0bf" text-anchor="end" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" letter-spacing="1.7">BUILD → MEASURE → PROVE</text>
+</svg>
