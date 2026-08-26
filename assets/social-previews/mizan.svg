@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">MIZAN social preview</title>
+  <desc id="desc">MIZAN sovereign AI assurance engine with five use-case suites, 36 controls, and native Arabic and English support.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071018"/><stop offset=".55" stop-color="#09131a"/><stop offset="1" stop-color="#05080c"/></linearGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#56d8ff"/><stop offset="1" stop-color="#b7f36b"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#294050" stroke-width="1" opacity=".24"/></pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1280" height="640" rx="30" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1278" height="638" rx="29" fill="none" stroke="#2d4352" stroke-width="2"/>
+  <rect x="1" y="78" width="1278" height="484" fill="url(#grid)"/>
+  <path d="M1 78H1279M1 562H1279" stroke="#263b49"/>
+  <circle cx="42" cy="39" r="6" fill="#ff756b"/><circle cx="64" cy="39" r="6" fill="#f2c94c"/><circle cx="86" cy="39" r="6" fill="#7ee787"/>
+  <text x="116" y="46" fill="#9fb2bf" font-family="SFMono-Regular,Consolas,monospace" font-size="16" letter-spacing="3">AK / OPEN SYSTEMS</text>
+  <text x="1218" y="46" text-anchor="end" fill="#6d8391" font-family="SFMono-Regular,Consolas,monospace" font-size="14" letter-spacing="2.5">PROOF / PUBLIC</text>
+
+  <text x="70" y="144" fill="#65dcfa" font-family="SFMono-Regular,Consolas,monospace" font-size="15" letter-spacing="4">SOVEREIGN AI ASSURANCE</text>
+  <text x="70" y="238" fill="#f6f8fa" font-family="Inter,Arial,sans-serif" font-size="82" font-weight="750" letter-spacing="-3">MIZAN</text>
+  <text x="355" y="235" fill="#b7f36b" font-family="Arial,sans-serif" font-size="50" font-weight="700">ميزان</text>
+  <text x="70" y="298" fill="#c4d0d8" font-family="Inter,Arial,sans-serif" font-size="28">Measure the behavior. Preserve the evidence.</text>
+  <rect x="70" y="331" width="570" height="2" fill="url(#signal)" opacity=".9"/>
+
+  <g transform="translate(745 126)" font-family="SFMono-Regular,Consolas,monospace">
+    <text x="0" y="0" fill="#78909f" font-size="13" letter-spacing="2">EVALUATION TRACE / 019</text>
+    <g fill="#0b151c" stroke="#3c5b6c" stroke-width="2">
+      <rect x="0" y="35" width="128" height="58" rx="9"/><rect x="166" y="35" width="128" height="58" rx="9"/><rect x="332" y="35" width="128" height="58" rx="9"/>
+    </g>
+    <text x="64" y="70" text-anchor="middle" fill="#afc0ca" font-size="13">SUITE</text><text x="230" y="70" text-anchor="middle" fill="#afc0ca" font-size="13">EVIDENCE</text><text x="396" y="70" text-anchor="middle" fill="#afc0ca" font-size="13">VERDICT</text>
+    <path d="M128 64H166M294 64H332" stroke="#63dafa" stroke-width="2"/>
+    <circle cx="147" cy="64" r="5" fill="#63dafa" filter="url(#glow)"/><circle cx="313" cy="64" r="5" fill="#b7f36b" filter="url(#glow)"/>
+    <g transform="translate(0 132)">
+      <text x="0" y="0" fill="#78909f" font-size="12">APPEND-ONLY HASH CHAIN</text>
+      <path d="M12 46H430" stroke="#355464" stroke-width="3"/>
+      <g fill="#09131a" stroke="#5c8295" stroke-width="2"><circle cx="24" cy="46" r="12"/><circle cx="124" cy="46" r="12"/><circle cx="224" cy="46" r="12"/><circle cx="324" cy="46" r="12"/><circle cx="424" cy="46" r="12"/></g>
+      <circle cx="424" cy="46" r="7" fill="#b7f36b" filter="url(#glow)"/>
+      <g fill="#78909f" font-size="10"><text x="24" y="76" text-anchor="middle">01</text><text x="124" y="76" text-anchor="middle">07</text><text x="224" y="76" text-anchor="middle">12</text><text x="324" y="76" text-anchor="middle">18</text><text x="424" y="76" text-anchor="middle">SHA</text></g>
+    </g>
+  </g>
+
+  <g transform="translate(70 397)" font-family="SFMono-Regular,Consolas,monospace">
+    <g><rect width="182" height="106" rx="12" fill="#0b151c" stroke="#304b5a"/><text x="20" y="37" fill="#6f8795" font-size="12" letter-spacing="2">USE-CASE SUITES</text><text x="20" y="80" fill="#f5f7f9" font-size="34" font-weight="700">05</text></g>
+    <g transform="translate(198)"><rect width="182" height="106" rx="12" fill="#0b151c" stroke="#304b5a"/><text x="20" y="37" fill="#6f8795" font-size="12" letter-spacing="2">CONTROLS</text><text x="20" y="80" fill="#f5f7f9" font-size="34" font-weight="700">36</text></g>
+    <g transform="translate(396)"><rect width="244" height="106" rx="12" fill="#0b151c" stroke="#304b5a"/><text x="20" y="37" fill="#6f8795" font-size="12" letter-spacing="2">NATIVE LANGUAGE</text><text x="20" y="80" fill="#b7f36b" font-size="30" font-weight="700">AR / EN</text></g>
+  </g>
+  <text x="70" y="605" fill="#78909f" font-family="SFMono-Regular,Consolas,monospace" font-size="14" letter-spacing="2">KAZEMKHANI / MIZAN</text>
+  <text x="1210" y="605" text-anchor="end" fill="#9fb2bf" font-family="SFMono-Regular,Consolas,monospace" font-size="14" letter-spacing="2">EVIDENCE → DECISION</text>
+</svg>

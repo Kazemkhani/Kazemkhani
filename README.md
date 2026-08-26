@@ -21,26 +21,30 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Kazemkhani/nova-mcp">01 / nova-mcp ↗</a></h3>
-      <p><code>VOICE AI · MCP · TYPESCRIPT</code></p>
-      <p>A typed MCP server that exposes NOVA's voice-agent API as 12 tools—calls, live status, quality, usage, and webhooks—directly inside AI clients.</p>
+      <h3><a href="https://github.com/Kazemkhani/mizan">01 / MIZAN ↗</a></h3>
+      <p><code>AI EVALUATION · EVIDENCE · BILINGUAL</code></p>
+      <p><strong>5 use-case suites · 36 controls · Arabic / English</strong></p>
+      <p>An adaptive assurance engine that produces append-only SHA-256 evidence artifacts and signed bilingual certificates for government AI decisions.</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Kazemkhani/outbound-intelligence-engine">02 / outbound-intelligence-engine ↗</a></h3>
-      <p><code>SALES INTELLIGENCE · AGENTS · CONTROL PLANE</code></p>
-      <p>A TypeScript system for discovery, enrichment, signal detection, explainable ICP scoring, and multi-channel sequencing behind a human approval gate.</p>
+      <h3><a href="https://github.com/Kazemkhani/nova-mcp">02 / nova-mcp ↗</a></h3>
+      <p><code>VOICE AI · MCP · TYPESCRIPT</code></p>
+      <p><strong>12 MCP tools · 47 tests · v1.0.1</strong></p>
+      <p>A typed server that puts voice-agent calls, live status, quality, usage, and webhooks directly inside MCP-compatible AI clients.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Kazemkhani/amirkazemkhani.com">03 / amirkazemkhani.com ↗</a></h3>
-      <p><code>REACT · TYPESCRIPT · WRITING</code></p>
-      <p>The public home for my shipped systems, technical writing, project record, and work at NOVA Labs.</p>
+      <h3><a href="https://github.com/Kazemkhani/outbound-intelligence-engine">03 / outbound-intelligence-engine ↗</a></h3>
+      <p><code>SALES INTELLIGENCE · AGENTS · CONTROL PLANE</code></p>
+      <p><strong>409 tests · gated sequencing · 0 release-audit findings</strong></p>
+      <p>A TypeScript control plane for explainable ICP scoring and multi-channel sequencing, with every real action behind an explicit human approval gate.</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Kazemkhani/real-estate-odoo">04 / real-estate-odoo ↗</a></h3>
-      <p><code>ODOO 19 · PYTHON · POSTGRESQL</code></p>
-      <p>Test-backed Odoo modules spanning the property lifecycle: listings, offers, role-based access, analytics, and automatic invoicing.</p>
+      <h3><a href="https://github.com/Kazemkhani/amirkazemkhani.com">04 / amirkazemkhani.com ↗</a></h3>
+      <p><code>REACT · TYPESCRIPT · WRITING</code></p>
+      <p><strong>Live deployment · 4 showcased systems · technical writing</strong></p>
+      <p>The deployed public home for my shipped systems, engineering record, field notes, and work at NOVA Labs.</p>
     </td>
   </tr>
 </table>
