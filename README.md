@@ -24,7 +24,7 @@
       <h3><a href="https://github.com/Kazemkhani/mizan">01 / MIZAN ↗</a></h3>
       <p><code>AI EVALUATION · EVIDENCE · BILINGUAL</code></p>
       <p><strong>5 use-case suites · 36 controls · Arabic / English</strong></p>
-      <p>An adaptive assurance engine that produces append-only SHA-256 evidence artifacts and signed bilingual certificates for government AI decisions.</p>
+      <p>An adaptive assurance engine that produces append-only SHA-256 evidence artifacts and inspectable Arabic / English assurance records for public-service AI.</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Kazemkhani/nova-mcp">02 / nova-mcp ↗</a></h3>
