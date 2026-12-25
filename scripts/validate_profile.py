@@ -54,6 +54,7 @@ def validate() -> None:
         fail("GIF is not animated")
 
     public_repos = {
+        "mizan",
         "nova-mcp",
         "outbound-intelligence-engine",
         "amirkazemkhani.com",
